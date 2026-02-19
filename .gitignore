@@ -1,0 +1,49 @@
+# --- OS 및 IDE 설정 ---
+.DS_Store
+.DS_Store?
+._*
+.vscode/
+.idea/
+*.swp
+*.log
+*.tmp
+
+# --- 보안 및 환경 변수 (절대 금지) ---
+.env
+.env.*
+*.pem
+*.key
+**/.env
+**/.env.*
+
+# --- Frontend (Expo / React Native / Node) ---
+node_modules/
+**/node_modules/
+.expo/
+dist/
+web-build/
+ios/
+android/
+expo-env.d.ts
+*.jks
+*.p12
+*.mobileprovision
+
+# --- Backend (Python / Django / FastAPI) ---
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+ENV/
+**/venv/
+**/.venv/
+db.sqlite3
+build/
+.ipynb_checkpoints/
+
+# --- 기타 빌드 결과물 ---
+bin/
+obj/
